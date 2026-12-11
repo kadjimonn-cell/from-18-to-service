@@ -4,7 +4,7 @@
 
 By **Adjimon Kouatonou, MBA** — RealAICoach LLC, San Antonio
 
-Selected in the 2014 Diversity Visa lottery, Adjimon arrived in Omaha in 2016 with $18, worked in Chicago and at McDonald's, and enlisted in the United States Air Force in 2019. Using tuition support, he earned his bachelor's degree in 2023 and Security+ certification, with support from his commanders. Now a father of three, he builds opportunity for others through RealAICoach and 25 roles in service, education, cybersecurity, and AI.
+Selected in the 2014 Diversity Visa lottery, Adjimon arrived in Omaha in 2016 with $18 — strangers at the Chicago airport had bought him McDonald's food; he did not work there — and enlisted in the United States Air Force in 2019. Using tuition support, he earned his bachelor's degree in 2023 and Security+ certification, with support from his commanders. Now a father of three, he builds opportunity for others through RealAICoach and 25 roles in service, education, cybersecurity, and AI.
 
 ## Read the story
 

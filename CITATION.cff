@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite Research Paper No. 08 as below."
+title: "From $18 to Service: How an Immigrant Who Arrived With Almost Nothing Found Hope in America, Wore the Uniform of the United States, Earned His Degrees, and Now Builds Opportunity for Others"
+type: other
+authors:
+  - family-names: "Kouatonou"
+    given-names: "Adjimon"
+    orcid: "https://orcid.org/0009-0005-5500-4919"
+    affiliation: "RealAICoach LLC, San Antonio, Texas"
+date-released: 2026-12-10
+doi: "10.5281/zenodo.25076289"
+url: "https://doi.org/10.5281/zenodo.25076289"
+repository-code: "https://github.com/kadjimonn-cell/from-18-to-service"
+license: "CC-BY-4.0"
+keywords:
+  - immigrant
+  - hope
+  - Diversity Visa Lottery
+  - U.S. Air Force
+  - gratitude
+  - education
+  - cybersecurity
+  - AI
+  - veterans
+  - RealAICoach

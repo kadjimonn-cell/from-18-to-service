@@ -11,8 +11,8 @@ Selected in the 2014 Diversity Visa Lottery, Adjimon arrived in Omaha in 2016 wi
 ## Read the story
 
 - **PDF in this repository:** Adjimon_Kouatonou_From_18_Dollars_to_Service_Story.pdf
-- **Zenodo (PDF, CC BY 4.0):** https://zenodo.org/records/25076289
-- **DOI:** https://doi.org/10.5281/zenodo.25076289
+- **Zenodo (PDF, CC BY 4.0):** https://zenodo.org/records/25428280
+- **DOI:** https://doi.org/10.5281/zenodo.25428280
 - **Concept DOI (all versions):** https://doi.org/10.5281/zenodo.25076288
 - **LinkedIn announcement:** https://lnkd.in/p/g_iHAdE5
 - **LinkedIn article:** https://www.linkedin.com/pulse/from-18-service-adjimon-kouatonou--axvwc/
@@ -25,7 +25,7 @@ Selected in the 2014 Diversity Visa Lottery, Adjimon arrived in Omaha in 2016 wi
 
 ## Citation
 
-Kouatonou, A. (2026). *From $18 to Service: How an Immigrant Who Arrived With Almost Nothing Found Hope in America, Wore the Uniform of the United States, Earned His Degrees, and Now Builds Opportunity for Others*. Zenodo. https://doi.org/10.5281/zenodo.25076289
+Kouatonou, A. (2026). *From $18 to Service: How an Immigrant Who Arrived With Almost Nothing Found Hope in America, Wore the Uniform of the United States, Earned His Degrees, and Now Builds Opportunity for Others*. Zenodo. https://doi.org/10.5281/zenodo.25428280
 
 ## Keywords
 
